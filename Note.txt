@@ -1,0 +1,32 @@
+==== Buổi 1 ====
+    * SPA:
+    * Component
+
+==== Buổi 2 ====
+    * Rendering element (Data binding)
+    * Handle Event
+    * State: Component re-render lại lần mới khi state có giá trị thay đổi
+    
+    
+==== Buổi 3 ====
+* List Key
+* Làm bài tập buổi 25 - Glasses
+
+==== Buổi 4 ====
+* Communication
+    * Props: Truyền data từ component cha => component con
+    * Lifting state up: Truyền data từ component con => component cha
+
+==== Buổi 5 ====
+    * Shopping Phone
+
+
+==== Buổi 6 ====
+    Redux toolkit: store
+    react-redux: Kết nối store với reactjs
+        - useSelector: lấy dữ liệu từ reducer xuống component
+        - useDispatch: đẩy dữ liệu từ component lên reducer
+    Shopping Phone
+
+==== Buổi 7 ====
+    * Shopping Phone Redux
